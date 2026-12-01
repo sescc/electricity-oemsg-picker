@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T03:27:31+00:00",
+ "fetched_at": "2026-12-01T10:56:42+00:00",
  "plans": [
   {
    "id": "geneco-get-it-fixed-12-12",
@@ -31,24 +31,21 @@
    "name": "Get It Fixed 24",
    "price_type": "fixed",
    "rates": {
-    "rate": 29.0
+    "rate": 30.5
    },
    "contract_months": 24,
    "daily_charge_cents": 0.0,
-   "rebate_sgd": 200.0,
-   "rebate_note": "For SP Customers: Use promo code GENECO200 for $200 bill rebate. For all other customers: Use promo code GENECO100 for $100 bill rebate. Limited sign-ups, T&Cs apply.",
+   "rebate_sgd": 130.0,
+   "rebate_note": "Use promo code GENECO130 for $130 bill rebate. Limited sign-ups, T&Cs apply.",
    "standard": true,
    "green": false,
    "smart_meter_required": false,
    "eligibility": null,
-   "conditions": [
-    "Largest rebate only for customers switching from SP Group."
-   ],
-   "factsheet_url": "https://drive.google.com/file/d/165FkF_27bn2Q945tbgyenP1bcmPQIXXC/view?usp=sharing",
+   "conditions": [],
+   "factsheet_url": "https://drive.google.com/file/d/1Z_-IbBp20svtH3NAT8-o7MtL7b9Hs2wp/view?usp=sharing",
    "source_url": "https://www.geneco.sg/residential/electricity-plans/",
    "terms": {},
-   "plan_code": "GetItFixed24_20260930",
-   "rebate_sgd_non_sp": 100.0
+   "plan_code": "GetItFixed24_20261201"
   },
   {
    "id": "geneco-give-us-a-try-6",
