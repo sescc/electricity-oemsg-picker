@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T21:34:17+00:00",
+ "generated_at": "2026-12-04T11:04:12+00:00",
  "oem_list_url": "https://www.openelectricitymarket.sg/residential/list-of-retailers",
  "oem_list_check": {
   "checked": true,
-  "checked_at": "2026-12-03T21:34:20+00:00",
+  "checked_at": "2026-12-04T11:04:15+00:00",
   "retailers_found": 7,
   "new_on_oem_list": [],
   "missing_from_oem_list": []
@@ -15,12 +15,14 @@
    "homepage": "https://floenergy.sg/",
    "plans_url": "https://floenergy.sg/residential",
    "method": "scrape",
-   "last_attempt_at": "2026-12-03T21:34:01+00:00",
    "status": "no_residential_plans",
    "message": "Residential plans announced as 'coming soon' (register-interest page).",
    "last_success_at": "2026-12-03T21:34:01+00:00",
+   "last_attempt_at": "2026-12-03T21:34:01+00:00",
+   "plan_count": 0,
    "data_as_of": "2026-12-03T21:34:01+00:00",
-   "plan_count": 0
+   "stale": null,
+   "skipped": "refreshed recently (rate limit)"
   },
   "geneco": {
    "id": "geneco",
@@ -28,12 +30,14 @@
    "homepage": "https://www.geneco.sg/",
    "plans_url": "https://www.geneco.sg/residential/electricity-plans/",
    "method": "scrape",
-   "last_attempt_at": "2026-12-03T21:34:01+00:00",
    "status": "ok",
    "message": "",
    "last_success_at": "2026-12-03T21:34:08+00:00",
+   "last_attempt_at": "2026-12-03T21:34:01+00:00",
+   "plan_count": 4,
    "data_as_of": "2026-12-03T21:34:08+00:00",
-   "plan_count": 4
+   "stale": null,
+   "skipped": "refreshed recently (rate limit)"
   },
   "keppel": {
    "id": "keppel",
@@ -53,12 +57,14 @@
    "homepage": "https://pacificlight.com.sg/",
    "plans_url": "https://pacificlight.com.sg/json/plan.json",
    "method": "scrape",
-   "last_attempt_at": "2026-12-03T21:34:08+00:00",
    "status": "ok",
    "message": "",
    "last_success_at": "2026-12-03T21:34:15+00:00",
+   "last_attempt_at": "2026-12-03T21:34:08+00:00",
+   "plan_count": 10,
    "data_as_of": "2026-12-03T21:34:15+00:00",
-   "plan_count": 10
+   "stale": null,
+   "skipped": "refreshed recently (rate limit)"
   },
   "sembcorp": {
    "id": "sembcorp",
@@ -78,12 +84,14 @@
    "homepage": "https://www.senokoenergy.com/",
    "plans_url": "https://www.senokoenergy.com/households/price-plans",
    "method": "scrape",
-   "last_attempt_at": "2026-12-03T21:34:15+00:00",
    "status": "ok",
    "message": "",
    "last_success_at": "2026-12-03T21:34:16+00:00",
+   "last_attempt_at": "2026-12-03T21:34:15+00:00",
+   "plan_count": 7,
    "data_as_of": "2026-12-03T21:34:16+00:00",
-   "plan_count": 7
+   "stale": null,
+   "skipped": "refreshed recently (rate limit)"
   },
   "tuas": {
    "id": "tuas",
@@ -91,12 +99,14 @@
    "homepage": "https://www.savewithtuas.com/",
    "plans_url": "https://www.savewithtuas.com/our-electricity-plans/",
    "method": "scrape",
-   "last_attempt_at": "2026-12-03T21:34:16+00:00",
    "status": "ok",
    "message": "",
    "last_success_at": "2026-12-03T21:34:17+00:00",
+   "last_attempt_at": "2026-12-03T21:34:16+00:00",
+   "plan_count": 3,
    "data_as_of": "2026-12-03T21:34:17+00:00",
-   "plan_count": 3
+   "stale": null,
+   "skipped": "refreshed recently (rate limit)"
   }
  }
 }
