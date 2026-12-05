@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T21:34:15+00:00",
+ "fetched_at": "2026-12-05T03:39:33+00:00",
  "plans": [
   {
    "id": "pacificlight-easy-save-0",
@@ -181,7 +181,7 @@
    "name": "Savvy Saver",
    "price_type": "fixed",
    "rates": {
-    "rate": 29.0
+    "rate": 30.5
    },
    "contract_months": 24,
    "daily_charge_cents": 0.0,
@@ -192,13 +192,13 @@
    "smart_meter_required": false,
    "eligibility": null,
    "conditions": [],
-   "factsheet_url": "https://pacificlight.com.sg/support/factsheet-detail/06-savvy-saver-24-8-oct-2026",
+   "factsheet_url": "https://pacificlight.com.sg/support/factsheet-detail/06-savvy-saver-24-4-dec-2026",
    "source_url": "https://pacificlight.com.sg/home/plans-new",
    "terms": {
     "auto_renewal_text": "Auto-renewed contract will remain on the same plan and duration. The electricity rate will be lower than the prevailing Regulated Tariff at renewal. All other fees remain unchanged. This is subject to Clause 3.2 of the Residential Electricity Contract.",
     "source_url": "https://pacificlight.com.sg/json/plan.json"
    },
-   "plan_code": "PLE_SAVVYSAVER24M_2026.10.08",
+   "plan_code": "PLE_SAVVYSAVER24M_2026.12.04",
    "extras": [
     "Pick rebates, KrisFlyer miles or yuu Points",
     "Use a referral code for S$20 off",
@@ -259,15 +259,15 @@
     "blocks": [
      {
       "upto_kwh": 300,
-      "rate": 29.2
+      "rate": 30.8
      },
      {
       "upto_kwh": 600,
-      "rate": 28.6
+      "rate": 30.2
      },
      {
       "upto_kwh": null,
-      "rate": 27.6
+      "rate": 29.2
      }
     ]
    },
@@ -280,13 +280,13 @@
    "smart_meter_required": true,
    "eligibility": null,
    "conditions": [],
-   "factsheet_url": "https://pacificlight.com.sg/support/factsheet-detail/08-Stack-It-Up-24-8-oct-2026",
+   "factsheet_url": "https://pacificlight.com.sg/support/factsheet-detail/08-Stack-It-Up-24-4-dec-2026",
    "source_url": "https://pacificlight.com.sg/home/plans-new",
    "terms": {
     "auto_renewal_text": "You will be notified at least 10 business days before your contract expires. On the renewal date, we will notify you of your auto-renewal electricity rates, with at least one of the tiered rates priced below the prevailing Regulated Tariff. All other fees shall remain unchanged. This is subject to Clause 3.2 of the Residential Electricity Contract.",
     "source_url": "https://pacificlight.com.sg/json/plan.json"
    },
-   "plan_code": "PLE_STACKITUP24M_2026.10.08",
+   "plan_code": "PLE_STACKITUP24M_2026.12.04",
    "extras": [
     "Full rates in Factsheet",
     "Pick rebates, KrisFlyer miles or yuu Points",
