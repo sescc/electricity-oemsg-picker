@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:04:16+00:00",
+ "generated_at": "2026-12-11T11:35:32+00:00",
  "sources": {
   "ses": {
    "ok": false,
@@ -10,17 +10,17 @@
   "tariff_datagov": {
    "ok": true,
    "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_61eac3cdb086814af485dcc682b75ae9&limit=5",
-   "fetched_at": "2026-12-04T11:04:19+00:00"
+   "fetched_at": "2026-12-11T11:35:35+00:00"
   },
   "weather_history": {
    "ok": true,
    "url": "https://archive-api.open-meteo.com/v1/archive",
-   "fetched_at": "2026-12-04T11:04:19+00:00"
+   "fetched_at": "2026-12-11T11:35:36+00:00"
   },
   "weather_seasonal": {
    "ok": true,
    "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
-   "fetched_at": "2026-12-04T11:04:20+00:00"
+   "fetched_at": "2026-12-11T11:35:37+00:00"
   }
  },
  "ses": {
@@ -4121,43 +4121,48 @@
    "mean_temp": 27.687,
    "cdd": 114.3,
    "days": 31
+  },
+  "2026-11": {
+   "mean_temp": 26.49,
+   "cdd": 74.7,
+   "days": 30
   }
  },
  "weather_seasonal": {
   "2026-12": {
-   "cdd_mean": 60.28,
-   "cdd_p10": 52.01,
-   "cdd_p90": 69.59,
+   "cdd_mean": 58.69,
+   "cdd_p10": 45.89,
+   "cdd_p90": 70.21,
    "members": 50
   },
   "2027-01": {
-   "cdd_mean": 75.84,
-   "cdd_p10": 65.9,
-   "cdd_p90": 82.18,
+   "cdd_mean": 70.88,
+   "cdd_p10": 59.92,
+   "cdd_p90": 79.92,
    "members": 50
   },
   "2027-02": {
-   "cdd_mean": 103.66,
-   "cdd_p10": 94.67,
-   "cdd_p90": 111.72,
+   "cdd_mean": 102.83,
+   "cdd_p10": 95.11,
+   "cdd_p90": 109.87,
    "members": 50
   },
   "2027-03": {
-   "cdd_mean": 123.42,
-   "cdd_p10": 112.87,
-   "cdd_p90": 136.6,
+   "cdd_mean": 123.07,
+   "cdd_p10": 112.28,
+   "cdd_p90": 133.66,
    "members": 50
   },
   "2027-04": {
-   "cdd_mean": 132.7,
-   "cdd_p10": 123.63,
-   "cdd_p90": 140.65,
+   "cdd_mean": 130.77,
+   "cdd_p10": 121.9,
+   "cdd_p90": 140.25,
    "members": 50
   },
   "2027-05": {
-   "cdd_mean": 134.13,
-   "cdd_p10": 123.95,
-   "cdd_p90": 145.43,
+   "cdd_mean": 132.31,
+   "cdd_p10": 122.97,
+   "cdd_p90": 141.41,
    "members": 50
   }
  }
