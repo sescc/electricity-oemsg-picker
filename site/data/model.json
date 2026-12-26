@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:36:53+00:00",
+ "generated_at": "2026-12-26T02:22:13+00:00",
  "sources": {
   "ses": {
    "ok": false,
@@ -10,17 +10,17 @@
   "tariff_datagov": {
    "ok": true,
    "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_61eac3cdb086814af485dcc682b75ae9&limit=5",
-   "fetched_at": "2026-12-19T01:20:00+00:00"
+   "fetched_at": "2026-12-26T02:22:12+00:00"
   },
   "weather_history": {
    "ok": true,
    "url": "https://archive-api.open-meteo.com/v1/archive",
-   "fetched_at": "2026-12-19T01:20:01+00:00"
+   "fetched_at": "2026-12-26T02:22:12+00:00"
   },
   "weather_seasonal": {
    "ok": true,
    "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
-   "fetched_at": "2026-12-19T01:20:02+00:00"
+   "fetched_at": "2026-12-26T02:22:13+00:00"
   }
  },
  "gst_factor": 1.09,
@@ -42,38 +42,45 @@
   },
   "forecast": {
    "2027-01": {
-    "cdd_per_day": 1.1391,
-    "raw_cdd_per_day": 2.2349,
-    "p10": 0.7848,
-    "p90": 1.3881,
+    "cdd_per_day": 1.0772,
+    "raw_cdd_per_day": 2.1648,
+    "p10": 0.6963,
+    "p90": 1.4736,
     "members": 50
    },
    "2027-02": {
-    "cdd_per_day": 2.2825,
-    "raw_cdd_per_day": 3.3783,
-    "p10": 2.0256,
-    "p90": 2.5078,
+    "cdd_per_day": 2.1433,
+    "raw_cdd_per_day": 3.2309,
+    "p10": 1.9088,
+    "p90": 2.4301,
     "members": 50
    },
    "2027-03": {
-    "cdd_per_day": 2.9526,
+    "cdd_per_day": 2.9607,
     "raw_cdd_per_day": 4.0484,
-    "p10": 2.5976,
-    "p90": 3.3009,
+    "p10": 2.6058,
+    "p90": 3.3091,
     "members": 50
    },
    "2027-04": {
-    "cdd_per_day": 3.2058,
+    "cdd_per_day": 3.214,
     "raw_cdd_per_day": 4.3016,
-    "p10": 2.9141,
-    "p90": 3.5177,
+    "p10": 2.9222,
+    "p90": 3.5259,
     "members": 50
    },
    "2027-05": {
-    "cdd_per_day": 3.2565,
+    "cdd_per_day": 3.2647,
     "raw_cdd_per_day": 4.3523,
-    "p10": 2.9493,
-    "p90": 3.5558,
+    "p10": 2.9574,
+    "p90": 3.564,
+    "members": 50
+   },
+   "2027-06": {
+    "cdd_per_day": 3.1736,
+    "raw_cdd_per_day": 4.2612,
+    "p10": 2.7933,
+    "p90": 3.4548,
     "members": 50
    }
   },

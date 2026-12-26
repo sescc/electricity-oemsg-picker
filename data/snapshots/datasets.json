@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:19:57+00:00",
+ "generated_at": "2026-12-26T02:22:08+00:00",
  "sources": {
   "ses": {
    "ok": false,
@@ -10,17 +10,17 @@
   "tariff_datagov": {
    "ok": true,
    "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_61eac3cdb086814af485dcc682b75ae9&limit=5",
-   "fetched_at": "2026-12-19T01:20:00+00:00"
+   "fetched_at": "2026-12-26T02:22:12+00:00"
   },
   "weather_history": {
    "ok": true,
    "url": "https://archive-api.open-meteo.com/v1/archive",
-   "fetched_at": "2026-12-19T01:20:01+00:00"
+   "fetched_at": "2026-12-26T02:22:12+00:00"
   },
   "weather_seasonal": {
    "ok": true,
    "url": "https://seasonal-api.open-meteo.com/v1/seasonal",
-   "fetched_at": "2026-12-19T01:20:02+00:00"
+   "fetched_at": "2026-12-26T02:22:13+00:00"
   }
  },
  "ses": {
@@ -4130,15 +4130,15 @@
  },
  "weather_seasonal": {
   "2027-01": {
-   "cdd_mean": 67.94,
-   "cdd_p10": 57.17,
-   "cdd_p90": 75.51,
+   "cdd_mean": 65.81,
+   "cdd_p10": 54.23,
+   "cdd_p90": 77.86,
    "members": 50
   },
   "2027-02": {
-   "cdd_mean": 102.7,
-   "cdd_p10": 94.89,
-   "cdd_p90": 109.55,
+   "cdd_mean": 98.22,
+   "cdd_p10": 91.09,
+   "cdd_p90": 106.94,
    "members": 50
   },
   "2027-03": {
@@ -4157,6 +4157,12 @@
    "cdd_mean": 132.31,
    "cdd_p10": 122.97,
    "cdd_p90": 141.41,
+   "members": 50
+  },
+  "2027-06": {
+   "cdd_mean": 129.54,
+   "cdd_p10": 117.98,
+   "cdd_p90": 138.09,
    "members": 50
   }
  }
