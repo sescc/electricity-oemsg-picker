@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T02:43:11+00:00",
+ "fetched_at": "2027-01-01T02:45:45+00:00",
  "plans": [
   {
    "id": "geneco-get-it-fixed-12-12",
@@ -13,7 +13,7 @@
    "contract_months": 12,
    "daily_charge_cents": 0.0,
    "rebate_sgd": 15.0,
-   "rebate_note": "Use promo code GENECO15 for $15 bill rebate​. Limited sign-ups, T&Cs apply.",
+   "rebate_note": "Use promo code GOLDEN15 ($15 bill rebate​, limited sign-ups). Limited sign-ups, T&Cs apply.",
    "standard": true,
    "green": false,
    "smart_meter_required": false,
@@ -35,8 +35,8 @@
    },
    "contract_months": 24,
    "daily_charge_cents": 0.0,
-   "rebate_sgd": 130.0,
-   "rebate_note": "Use promo code GENECO130 for $130 bill rebate. Limited sign-ups, T&Cs apply.",
+   "rebate_sgd": 150.0,
+   "rebate_note": "Use promo code GOLDEN150 ($150 bill rebate, limited sign-ups). Limited sign-ups, T&Cs apply.",
    "standard": true,
    "green": false,
    "smart_meter_required": false,
@@ -54,7 +54,7 @@
    "name": "Give Us A Try",
    "price_type": "fixed",
    "rates": {
-    "rate": 31.0
+    "rate": 27.0
    },
    "contract_months": 6,
    "daily_charge_cents": 0.0,
@@ -65,10 +65,10 @@
    "smart_meter_required": false,
    "eligibility": null,
    "conditions": [],
-   "factsheet_url": "https://drive.google.com/file/d/1rAbOhMarW3NZD_2AOkP6PC71F-GfYqfW/view?usp=sharing",
+   "factsheet_url": "https://drive.google.com/file/d/1aY4cz1UO5FAfnGPoecRTCWkOPqrY8PBu/view?usp=sharing",
    "source_url": "https://www.geneco.sg/residential/electricity-plans/",
    "terms": {},
-   "plan_code": "GiveUsATry_20260804"
+   "plan_code": "GiveUsATry_20261230"
   },
   {
    "id": "geneco-get-it-7-to-7-24",
